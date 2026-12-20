@@ -1,5 +1,7 @@
 # claim-voucher
 
+[![ci](https://github.com/bugshunter666/eip712-voucher-redemption/actions/workflows/ci.yml/badge.svg)](https://github.com/bugshunter666/eip712-voucher-redemption/actions/workflows/ci.yml)
+
 Signed reward vouchers for an off-chain game economy, with replay protection.
 
 A player earns tokens in the game, then claims them on chain. The claim endpoint used to trust
